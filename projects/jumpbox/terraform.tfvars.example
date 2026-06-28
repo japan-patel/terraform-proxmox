@@ -1,0 +1,7 @@
+node_name = "nodename"
+hostname  = "vmtest"
+ipv4      = "10.0.0.1/24"
+gw_ip     = "10.0.0.1"
+interface = ""
+bridge = ""
+storage = ""

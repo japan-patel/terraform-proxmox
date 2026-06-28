@@ -1,0 +1,15 @@
+# Terraform state - never commit
+*.tfstate
+*.tfstate.backup
+
+# Terraform working directory - auto generated
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive var files
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
